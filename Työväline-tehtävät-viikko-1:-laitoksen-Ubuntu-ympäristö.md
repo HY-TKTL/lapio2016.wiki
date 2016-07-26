@@ -1,18 +1,20 @@
-Terve! Tässä kurssin ensimmäisen viikon tehtävät. Ne on parasta tehdä pajassa. Ne myös kannattaa tehdä laitoksen koneilla, omalla koneella/miniläppärillä joutuu toisinaan soveltamaan. Mutta jos omalla koneella on Ubuntu, pitäisi mennä aika kivuttomasti.
+Terve! Tässä kurssin ensimmäisen viikon tehtävät. Ne on parasta tehdä pajassa. Ne myös kannattaa tehdä laitoksen koneilla, omalla koneella joutuu toisinaan soveltamaan. Mutta jos omalla koneella on Ubuntu, pitäisi mennä aika kivuttomasti.
 
-Pajaohjaaja merkitsee tehtävät tehdyksi pajassa. Tehtäviä tehdessä on suotavaa raportoida itseäsi varten muistiinpanoja tehtävistä (mikä oli vaikeaa / uusi loitsu jonka opin). Samalla voit ylläpitää tehty/ei tehty -listaa tehtävistä. Tästä on hyötyä, kun raportoit pajaohjaajalle tekemäsi tehtävät.
+**TÄRKEÄÄ**
+
+Tehtävät merkitään itse [LapioStats-palveluun](lapiostats.heroku.com). Jokaisen opiskelijan tulee luoda itselleen tunnus sivulle, ja käyttää nimenään omaa opiskelijanumeroa. Tämä on tärkeää, sillä kurssin tulokset (arvostelut, yms) merkitään lapiostatsin kautta.
+
+Ohjelma on [avointa lähdekoodia](https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi), ja sitä voi katsella ja parantaa [Githubissa](https://github.com/coolnesss/lapio-stats). Ei tarvitse vielä tietää mitä tämä tarkoittaa.
 
 Apua tehtäviin löytyy internetistä. Erityisesti [TKO-älyn fuksiwiki](http://fuksiwiki.tko-aly.fi/Fuksiwiki) ja laitoksen [tietotekniikka-sivut](https://www.cs.helsinki.fi/tietotekniikka/) ovat hyödyllisiä.
 
 Tarkoitus ei ole, että ohjeissa kerrotaan kaikki. Opiskelemme **Tietojenkäsittelytiedettä**, ja siksi
-hakukone on todella tärkeä, ei pelkästään tällä vaan kaikilla laitoksen kursseilla. Ei pidä kuitenkaan
+hakukone on todella tärkeä, ei pelkästään tällä, vaan kaikilla laitoksen kursseilla. Ei pidä kuitenkaan
 panikoida jos ei löydä haluamaansa asiaa internetistä, pajasta saa apua. Osa tehtävistä on kuitenkin
 sen verran yksinkertaisia, että ohjaajan voi olla tosi vaikea antaa niihin vinkkiä ilman että paljastaa
 ratkaisun!
 
 **Jos on jotain ohjaajiin liittyvää palautetta tai kommenttia, niin se on erittäin tervetullutta Chang Rajanille tai Joni Salmelle, chra (ät) cs.helsinki.fi tai josalmi (ät) cs.helsinki.fi**
-
-**TÄRKEÄÄ** käytämme pisteidenlaskuun kurssilla upeaa lapiostats järjestelmää. Omia pisteitä voi käydä kurkkaamassa [täältä](http://lapiostats.herokuapp.com/). Ohjaaja kirjaa järjestelmään pisteet kun hän tarkistaa tehtäväsi. Jos huomaat, että pisteissä on ongelmia, ota yhteyttä :)
 
 Tehtävät on numeroinnin sijaan nimetty [näin], jolloin niihin voi yksikäsitteisesti viitata ja etsiä selaimen hakutoiminnolla (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
@@ -38,13 +40,11 @@ Myöhemmin tehtävässä [email-ohjaus](#email-ohjaus) ohjataan helsinki.fi -pos
 
 > HUOM: Mappi-postin kanssa saattaa joutua hiukan tapella, mutta fuksiwikin ohjeista löytyy mappi-postipalvelimen osoite (ml.mappi.helsinki.fi), ja kertomalla se Thunderbirdille pitäisi toimia. Myös postin lähetys onnistuu, mutta lähetetyn viestin kopiointi Sent-kansioon ei välttämättä.
 
-> *HUOM: Laitoksella on käytössä [DMARC](http://www.cs.helsinki.fi/uutiset/77619), eli kaiken sähköpostin joka väittää tulevansa cs.helsinki.fi -osoitteesta pitää oikeasti tulla sieltä. Jos et ymmärtänyt, kysy ohjaajalta.*
-
 # [terminal]
 
 Avaa pääte (Dash→kirjoita "Terminal") (tai vaihtoehtoisesti paina <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>T</kbd> ).
 
-> Dash on vasemman yläkulman Ubuntu-logolla varustettu emokäynnistin. Sen saa esiin myös Windows-näppäimellä.
+> Dash on vasemman yläkulman Ubuntu-logolla varustettu käynnistin. Sen saa esiin myös Windows-näppäimellä.
 
 Komenna `ls -l`.
 
@@ -84,7 +84,7 @@ Avaa toinen pääte. Ota tekstipohjainen etäyhteys palvelimelle shell: `ssh she
 
 Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
 
-*Jatkossa tulee lisää ssh-etäyhteystehtäviä..*
+*Jatkossa tulee lisää ssh-etäyhteystehtäviä.*
 
 *Laitoksella on kolme opiskelijoiden yleiskäyttöön tarkoitettua etä-ssh-linux-palvelinta: melkki, melkinpaasi ja melkinkari (.cs.helsinki.fi). Periaatteessa shell.cs.helsinki.fi saisi ohjata näistä vähiten ruuhkaiseen, mutta nykyisellään se ohjaa aina melkinpaasiin.*
 
@@ -96,10 +96,9 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 Käytössäsi on kaksi eri kotihakemistoa.
 
-- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla)
-- CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/home/tktl-csfs/fs2/home/kayttajatunnus`
+- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla) polussa `/home/kayttajatunnus`
+- CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/cs/home/kayttajatunnus`
 
-> Joillakin CSFS kotihakemisto saattaa sijaita myös polussa `/home/tktl-csfs/fs/home/kayttajatunnus`
 
 Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s ......... ...`
 
@@ -213,7 +212,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 
 # [email-ohjaus]
 
-Sähköpostin ohjausta. 
+Sähköpostin ohjausta.
 
 Sinulla on yliopistolla tarjolla n. seuraavat sähköpostiosoitteet:
 
@@ -238,7 +237,7 @@ Myös tästä voi olla hyötyä <http://www.cs.helsinki.fi/o365/o365-kirje.html>
 Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
 # [http]
-  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2015-ohjelmointi.mooc.fi/viikko1/) koneellemme. (Muista `man wget`!)
+  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2016-ohjelmointi.mooc.fi/viikko1/) koneellemme. (Muista `man wget`!)
   Avaa ensin tiedosto haluamallasi tekstieditorilla (nano, gedit). Mitä huomaat? Avaa nyt sivu selaimessa komennolla `firefox <tiedoston nimi>`  (Tiedosto on luultavasti nimeltään index.html). Nyt näyttää paremmalta, mutta jotain on vieläkin hassusti.
 
   Tämä johtuu siitä, että latasimme ainoastaan sivun HTML-koodin. Kuitenkin olellinen osa nettisivuja on myös Javascript ja CSS, joita emme saaneet ladattua mukaan. Perehdymme näihin syvällisemmin ensi viikolla.
@@ -246,7 +245,7 @@ Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
 # [ssh-irc]
 
-1. Noudata [fuksiwikin ohjeita](http://fuksiwiki.tko-aly.fi/IRC-ohjeet) irkin päälle laittamiseksi ja käy ainakin kääntymässä kanavalla #lapio2015 IRCnetissä. Kanavalla ei tarvitse sanoa mitään.
+1. Noudata [fuksiwikin ohjeita](http://fuksiwiki.tko-aly.fi/IRC-ohjeet) irkin päälle laittamiseksi ja käy ainakin kääntymässä kanavalla #lapio2016 IRCnetissä. Kanavalla ei tarvitse sanoa mitään.
 
 2. Tee `.bash_aliases` -tiedostoon alias irc, joka ottaa laitokselle (melkki.cs.helsinki.fi) ssh-yhteyden ja ajaa suoraan komennon `screen -dr`. ssh-komento vaatii parametrin `-t`, jotta se suostuu avaamaan screenin "pseudo-tty":lle (ks. man ssh).
 
