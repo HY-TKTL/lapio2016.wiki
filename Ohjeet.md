@@ -1,5 +1,3 @@
-# Ohjeet
-
 Kurssilla tehdään paljon tehtäviä ja ne palautetaan itse [LapioStats-järjestelmään](https://lapiostats.herokuapp.com). Tehtävistä ja pajasta löydät lisätietoa ylävalikosta. LapioStatsiin tulee rekisteröityä käyttäen omaa opiskelijanumeroa.
 
 Tarkoitus on, että kun olet tehnyt kunkin viikon tehtävät, merkitset tehtyjen tehtävien määrän järjestelmään kohdasta "Create submission" (eli luo palautus). Voit myös muokata palautustasi myöhemmin, lisäten pisteitä, kunhan teet lisäyksen ennen kunkin viikon deadlineä. Tämä onnistuu samasta napista. 
