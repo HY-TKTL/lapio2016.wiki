@@ -2,7 +2,7 @@ Terve! Tässä kurssin ensimmäisen viikon tehtävät. Ne on parasta tehdä paja
 
 **TÄRKEÄÄ**
 
-Tehtävät merkitään itse [LapioStats-palveluun](lapiostats.heroku.com). Jokaisen opiskelijan tulee luoda itselleen tunnus sivulle, ja käyttää nimenään omaa opiskelijanumeroa. Tämä on tärkeää, sillä kurssin tulokset (arvostelut, yms) merkitään lapiostatsin kautta.
+Tehtävien suoritus merkitään itse [LapioStats-palveluun](lapiostats.heroku.com). Jokaisen opiskelijan tulee luoda itselleen tunnus sivulle käyttäen omaa opiskelijanumeroa. Tämä on tärkeää, sillä kurssin tulokset (arvostelut, yms) merkitään lapiostatsin kautta.
 
 Ohjelma on [avointa lähdekoodia](https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi), ja sitä voi katsella ja parantaa [Githubissa](https://github.com/coolnesss/lapio-stats). Ei tarvitse vielä tietää mitä tämä tarkoittaa.
 
@@ -96,8 +96,8 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 Käytössäsi on kaksi eri kotihakemistoa.
 
-- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla) polussa `/home/kayttajatunnus`
-- CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/cs/home/kayttajatunnus`
+- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla ja laitoksen palvelimilla) polussa `/home/kayttajatunnus`
+- CSFS (CS) kotihakemisto polussa `/cs/home/kayttajatunnus`
 
 
 Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s ......... ...`
@@ -245,6 +245,8 @@ Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
 # [ssh-irc]
 
+IRC on todella hyödyllinen työkalu opinnoissasi, sillä sieltä löytää lähes kaikkiin kursseihin apua. Sinne pääsy tehdään helpoksi näillä ohjeilla.
+
 1. Noudata [fuksiwikin ohjeita](http://fuksiwiki.tko-aly.fi/IRC-ohjeet) irkin päälle laittamiseksi ja käy ainakin kääntymässä kanavalla #lapio2016 IRCnetissä. Kanavalla ei tarvitse sanoa mitään.
 
 2. Tee `.bash_aliases` -tiedostoon alias irc, joka ottaa laitokselle (melkki.cs.helsinki.fi) ssh-yhteyden ja ajaa suoraan komennon `screen -dr`. ssh-komento vaatii parametrin `-t`, jotta se suostuu avaamaan screenin "pseudo-tty":lle (ks. man ssh).
@@ -283,7 +285,7 @@ Git löytyy laitoksen koneilta ja kaikista Ubuntu-asennuksista valmiiksi. Kloona
 
 # [plan]
 
-Luo [cs-kotihakemistoosi](#kotihakemistot) `.plan`-tiedosto (huom. piste) haluamallasi tekstieditorilla tai vaikka komennolla echo, jonka tulostuksen ohjaat tiedostoon [uudelleenohjaus-operaattorilla >](http://en.wikipedia.org/wiki/Redirection_(computing)). Laita tiedostoon MAAILMANVALLOITUSSUUNNITELMASI.
+Luo [ad-kotihakemistoosi](#kotihakemistot) `.plan`-tiedosto (huom. piste) haluamallasi tekstieditorilla tai vaikka komennolla echo, jonka tulostuksen ohjaat tiedostoon [uudelleenohjaus-operaattorilla >](http://en.wikipedia.org/wiki/Redirection_(computing)). Laita tiedostoon MAAILMANVALLOITUSSUUNNITELMASI.
 
 Komenna ssh-palvelimella `cat .plan`, tulostaa (näytölle) tiedoston sisällön. Komenna `chmod a+r .plan` ja `finger tunnus` (korvaa omalla käyttäjätunnuksellasi). Pitäisi näkyä maailmanvalloitussuunnitelmasi.
 

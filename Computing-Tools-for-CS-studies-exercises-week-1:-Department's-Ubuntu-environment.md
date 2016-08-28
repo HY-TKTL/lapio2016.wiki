@@ -1,16 +1,16 @@
-Welcome! This document holds the first week's exercises. They're best to be done at paja (hands-on lab). It's also best to do them with department's computers, as with your own computer some tasks are different. But if you have the latest Ubuntu on your own computer, it's ok enough.
+Welcome! This document holds the first week's exercises. They're best to be done at paja (hands-on lab). It's also best to do them with department's computers, as with your own computer some tasks are different. However, if you have a new Ubuntu installation on your computer, it should be enough.
 
-In paja, the paja instructor marks the exercises as done (when you have done them) and helps you with them. So even if you do the exercises at home, you have to come and show them at paja.
+**TÄRKEÄÄ**
 
-> NOTE. It's very useful to create a "journal" while doing the exercises. That way, you can report for yourself what was the trick and write down useful code snippets. Also when the paja instructor checks your exercises, you have a DONE/not done list of the exercises.
+Everyone should submit their completed excercises to [the LapioStats service](lapiostats.heroku.com). You should create an account on the site with your own student ID. This is important, since all your progress is tracked through the site.
+
+The software is [open source software](https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi), and you can view the code and make it better on [Github](https://github.com/coolnesss/lapio-stats). If you don't know what this means yet, it's no problem.
 
 Help is available on the Internet. In particular, department's  [IT pages](https://www.cs.helsinki.fi/en/compfac) are useful.
 
-The material here won't tell the whole story. Since we are studying computer science, online search engines are a really important part of finding information, not just on this course but on all the courses in our department. If you don't find or figure out the answer right away, don't panic, the instructors in paja will help you. Some of the exercises are really simple though, so it will be difficult for the instructor to give you a hint without spoiling the solution! 
+The material here won't tell the whole story. Since we are studying computer science, online search engines are a really important part of finding information, not just on this course but on all the courses in our department. If you don't find or figure out the answer right away, don't panic, the instructors in paja will help you. Some of the exercises are really simple though, so it will be difficult for the instructor to give you a hint without spoiling the solution!
 
-If you have some feedback or comment regarding the instructors it is very welcome to Chang Rajani or Joni Salmi, chra (at) cs.helsinki.fi or josalmi (at) cs.helsinki.fi
-
-**Important** On this course we use the lapiostats system for keeping track of points. You can have a look at your own points [here](http://lapiostats.herokuapp.com/). The instructor will write up your points when he or she checks your exercises. If you notice an error in the system, let an instructor know and they'll fix it for you, or contact us with the emails above :) 
+If you have some feedback or comment regarding the instructors it is very welcome to Chang Rajani at chra (at) cs.helsinki.fi.
 
 Instead of numbering, tasks are named [like-this]. This way they can be unambiguously referred to and searched via web browser's search tool (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
@@ -76,7 +76,7 @@ Man is a browser for manual pages. It displays odd [groff-formatted](http://en.w
 
 Open another terminal. Do a text-based remote access to the server shell: `ssh shell.cs.helsinki.fi`. Enter password when asked. If you are doing this from your own computer, the correct command is `ssh <username>@shell.cs.helsinki.fi` where `<username>` is your university username. Run `ls -l`. Should look the same as the ls commands in previous exercises.
 
-On Windows you use [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/).
+On Windows you can use [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/).
 
 In the future there will be more ssh tasks. The previous directory listing commands (`ls -l`) list the contents of your home directory. Your home directory is a network drive, and is physically located in the basement at file server fs. Previous ls commands were run from a local paja computer (for example, called dac-40). On this task, it was run remotely on machine shell.cs.helsinki.fi (which is an alias for melkinpaasi.cs.helsinki.fi).
 
@@ -84,8 +84,8 @@ In the future there will be more ssh tasks. The previous directory listing comma
 
 You have two different home directories.
 
-- Helsinki University (AD) home directory (local/paja computers)
-- CSFS (CS) home directory (Departments Linux-servers) is located at `/home/tktl-csfs/fs2/home/usernamehere`
+- Helsinki University (AD) home directory (local/paja computers and department's servers)
+- CSFS (CS) home directory is located at `/home/tktl-csfs/fs2/home/usernamehere`
 
 > Your CSFS home directory might also be located at `/home/tktl-csfs/fs/home/usernamehere`
 
@@ -107,7 +107,7 @@ Do a remote connection to a remote server installation of Windows ([winserver.cs
 
 Add Terminal as Unity launcher (the left edge of screen). [Instructions](https://help.ubuntu.com/12.04/ubuntu-help/shell-apps-favorites.html).
 
-Also add the useful Remote Windows as a launcher. 
+Also add the useful Remote Windows as a launcher.
 
 Later Ubuntu releases made adding custom launchers [a wonderful (and therefore irrational) difficult experience](https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles)  (left as Google translated). On cs, the gnome-desktop-item-edit command from the link works as such. NB. created launcher (.desktop file) goes to the desktop, where it still needs to be added as Unity launcher.
 
@@ -141,7 +141,7 @@ Command `nano Hello.java`. Copy-paste, save and exit nano: <kbd>ctrl</kbd> + <kb
 
 Compile and run the file that you created in java: `javac Hello.java`, `java Hello`.
 
-*Nano commands: <kbd>ctrl</kbd> + <kbd>x</kbd> to exit(you are asked to save, if you have made ​​changes to a file). <kbd>ctrl</kbd> + <kbd>o</kbd> to save, but not exit nano. More commands at the bottom of the nano.*
+*Nano commands: <kbd>ctrl</kbd> + <kbd>x</kbd> to exit (you are asked to save, if you have made ​​changes to a file). <kbd>ctrl</kbd> + <kbd>o</kbd> to save, but not exit nano. More commands at the bottom of the nano.*
 
 > Btw. Putty-ssh and nano allows you to program Java from home Windows. Open two Putty ssh windows. On first, command `nano Moi.java`, <kbd>ctrl</kbd> + <kbd>o</kbd> to save. The second `javac Moi.java && java Moi`. However, this is of course better with an IDE, such as [NetBeans](https://netbeans.org/).
 
@@ -210,13 +210,13 @@ Test by sending e-mail to the address, which you redirected to another address.
 
 
 # [http]
-Let's use the `wget` command and download the [first week of MOOC](http://2015-ohjelmointi.mooc.fi/viikko1/) to our computer (remember `man wget`!). First open the file with a text editor of your choosing (nano, gedit). What do you notice? Next open it up in the browser with the command `firefox <filename>` (the file is likely called index.html). Now it looks a bit better, but there's still something wrong.
+Let's use the `wget` command and download the [first week of MOOC](http://mooc.cs.helsinki.fi/programming-part1/material-2013/week-1?noredirect=1) to our computer (remember `man wget`!). First open the file with a text editor of your choosing (nano, gedit). What do you notice? Next open it up in the browser with the command `firefox <filename>` (the file is likely called index.html). Now it looks a bit better, but there's still something wrong.
 
 This is because we only downloaded the HTML source code of the website. Web pages also consist of Javascript and CSS, both of which we didn't download. We'll take a more in-depth look at these two in the following week.
 
 # [ssh-irc]
 
-This exercise does not actually force you to use IRC, but it’s mainly useful to people who do :)
+IRC is a very useful tool in CS studies, and you can find help there for almost any course. It's extremely useful to set it up.
 
 1. Set up Screen and Irssi. It’s easiest to follow the instructions in [fuksiwiki](http://fuksiwiki.tko-aly.fi/IRC-ohjeet), so maybe ask a Finnish friend or one of the paja-tutors to help you out. There is also a more [advanced tutorial](http://quadpoint.org/articles/irssi/). No need to really start using IRC though.
 2. On your home computer, create an alias irc (or anything you like) in your .bash_aliases. This should automatically connect to the department (melkki.cs.helsinki.fi) via ssh, and run the command `screen -dr`. The ssh command requires the parameter `-t`, so that it will run screen for "pseudo-tty" (see `man ssh`).
@@ -261,7 +261,7 @@ Git can be found on the department's computers and on all Ubuntu installations. 
 
 # [plan]
 
-Create a .plan (there’s a dot!) file on your CS home directory using one of the Linux-servers. You can use your favorite text editor or redirect the output of the [echo](http://en.wikipedia.org/wiki/Echo_(command)) command on the terminal to create the file. Output is redirected using the [> operator](http://en.wikipedia.org/wiki/Redirection_%28computing%29).
+Create a .plan (there’s a dot!) file on your AD home directory using one of the Linux-servers. You can use your favorite text editor or redirect the output of the [echo](http://en.wikipedia.org/wiki/Echo_(command)) command on the terminal to create the file. Output is redirected using the [> operator](http://en.wikipedia.org/wiki/Redirection_%28computing%29).
 
 Type `cat .plan` to output the file contents. Use `chmod a+r .plan` to make the file readable to world and `finger username` to reveal your WORLD DOMINATION PLANS.
 
