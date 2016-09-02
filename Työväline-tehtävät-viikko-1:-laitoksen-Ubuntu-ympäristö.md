@@ -88,10 +88,6 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 *Laitoksella on kolme opiskelijoiden yleiskäyttöön tarkoitettua etä-ssh-linux-palvelinta: melkki, melkinpaasi ja melkinkari (.cs.helsinki.fi). Periaatteessa shell.cs.helsinki.fi saisi ohjata näistä vähiten ruuhkaiseen, mutta nykyisellään se ohjaa aina melkinpaasiin.*
 
-> HUOM! Etäpalvelimilla on eri kotihakemisto kuin mikroluokkien tietokoneilla.
-
-*[AD-kotihakemistoon](#kotihakemistot) pääsee tktl-pangolin.it.helsinki.fi palvelimelta*
-
 # [kotihakemistot]
 
 Käytössäsi on kaksi eri kotihakemistoa.
