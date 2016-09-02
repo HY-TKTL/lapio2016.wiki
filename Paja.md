@@ -8,6 +8,7 @@ HUOM: pajan päivystysajat vaihtelevat viikottain.
 
 Ensimmäisen viikon pajapäivystysajat tämän kurssin suhteen ovat:
 
+(ilmestyvät kohta) 
 |Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
 |:--------|:------|:----------|:------|:--------|
-|12-14 | 14-18 | 10-16 (BK107) | 10-16 (BK107) | 14-18 |
+| |  |  |  |  |
