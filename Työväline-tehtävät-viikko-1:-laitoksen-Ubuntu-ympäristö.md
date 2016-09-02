@@ -50,7 +50,7 @@ Komenna `ls -l`.
 
 Hae internetistä [satunnainen lolcat](http://icanhas.cheezburger.com/?random) ja tallenna kuva kotihakemistossasi olevaan Downloads-hakemistoon (johon selain oletuksena tallentaa). Toista `ls -l`. Näkyykö lolcat?
 
-Ei pitäisi näkyä, joskin Downloads-hakemiston aikaleima on muuttunut. Vaihda hakemistoon: `cd Downloads`. Toista `ls -ls`. Joko näkyy?
+Ei pitäisi näkyä, joskin Downloads-hakemiston aikaleima on muuttunut. Vaihda hakemistoon komennolla `cd Downloads`. Toista `ls -ls`. Joko näkyy?
 
 Avaa myös tiedostoselain kotihakemistoosi (vasemman reunan Home Folder -käynnistin/launcher). Etsi lolcat näkyviin tiedostoselaimella.
 
