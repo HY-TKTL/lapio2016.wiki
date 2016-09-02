@@ -1,6 +1,6 @@
 Welcome! This document holds the first week's exercises. They're best to be done at paja (hands-on lab). It's also best to do them with department's computers, as with your own computer some tasks are different. However, if you have a new Ubuntu installation on your computer, it should be enough.
 
-**TÄRKEÄÄ**
+**IMPORTANT**
 
 Everyone should submit their completed excercises to [the LapioStats service](lapiostats.heroku.com). You should create an account on the site with your own student ID. This is important, since all your progress is tracked through the site.
 
