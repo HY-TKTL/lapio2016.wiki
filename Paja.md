@@ -8,10 +8,10 @@ HUOM: pajan päivystysajat vaihtelevat viikottain.
 
 Ensimmäisen viikon pajapäivystysajat tämän kurssin suhteen ovat:
 
-(lopulliset ilmestyvät kohta)
+Paja on ensisijaisesti luokassa BK107, ellei siellä ole jotain muuta opetusta. Jos on, niin paja siirtyy luokkaan C221.
 
 |Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
 |:--------|:------|:----------|:------|:--------|
-|12-14 | 14-18 | 10-16 (BK107) | 10-16 (BK107) | 14-18 |
+|(ei pajaa) | 12-14, 16-18 | 14-18 | 12-16 | 12-14 |
 
 
