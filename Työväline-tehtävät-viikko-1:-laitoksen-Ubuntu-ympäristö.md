@@ -92,8 +92,8 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 Käytössäsi on kaksi eri kotihakemistoa.
 
-- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla ja laitoksen palvelimilla) polussa `/home/kayttajatunnus`
-- CSFS (CS) kotihakemisto polussa `/cs/home/kayttajatunnus`
+- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla ja laitoksen palvelimilla) polussa `/home/<käyttäjätunnus>`
+- CSFS (CS) kotihakemisto polussa `/cs/home/<käyttäjätunnus>`
 
 
 Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s ......... ...`
