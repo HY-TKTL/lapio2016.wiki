@@ -384,7 +384,7 @@ Noniin! Jos innostuit (JA KUKA EI OIS INNOSTUNUT???), tässä ehdotuksia oman vi
 2. Web-kamera, tallenna video esim.
 
     1. Ubuntu: Cheese
-    2. OS X: iMovie (Photo Booth ei taida osata videota)
+    2. OS X: Photo Booth
     3. Windows: jotain tulee varmaan mukana?
 
 3. Screencast, eli tallenna tietokoneen "näytön" tapahtumia
