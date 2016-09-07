@@ -87,7 +87,8 @@ You have two different home directories.
 - Helsinki University (AD) home directory (local/paja computers and department's servers) located at `/home/<username here>`
 - CSFS (CS) home directory located at `/cs/home/<username here>`
 
-Make a [symbolic link](http://en.wikipedia.org/wiki/Symbolic_link) in your AD home directory which points to your CSFS home directory: `ln -s ........ .......`
+Make a [symbolic link](http://en.wikipedia.org/wiki/Symbolic_link) in your AD home directory which points to your CSFS home directory, with the following command:  
+`ln -s ........ .......`
 
 Check out the `ln` command manual by typing `man ln` and find out how to create a symbolic link.
 
