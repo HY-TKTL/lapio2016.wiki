@@ -365,7 +365,7 @@ Okay! If you're excited (AND WHO'S NOT???), here's suggested programs for creati
 2. Web-camera & grab some video
 
     - Ubuntu: Cheese
-    - OS X: iMovie (Photo Booth can't do video I think)
+    - OS X: Photo Booth
     - Windows: something's bundled maybe?
 
 3. Screencast, ie. save the computer screen events
