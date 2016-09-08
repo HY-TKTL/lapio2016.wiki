@@ -4,7 +4,7 @@ Welcome! This document holds the first week's exercises. They're best to be done
 
 Everyone should submit their completed excercises to [the LapioStats service](https://lapiostats.herokuapp.com). You should create an account on the site with your own student ID. This is important, since all your progress is tracked through the site.
 
-The software is [open source software](https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi), and you can view the code and make it better on [Github](https://github.com/coolnesss/lapio-stats). If you don't know what this means yet, it's no problem.
+The software is [open source software](https://en.wikipedia.org/wiki/Open-source_software), and you can view the code and make it better on [Github](https://github.com/coolnesss/lapio-stats). If you don't know what this means yet, it's no problem.
 
 Help is available on the Internet. In particular, department's  [IT pages](https://www.cs.helsinki.fi/en/compfac) are useful.
 
