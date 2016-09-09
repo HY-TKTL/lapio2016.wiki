@@ -256,7 +256,7 @@ On the Department computers, and more generally on Ubuntu, the default permissio
 
 Git is a very useful tool that is used on many of the department's courses, as well as in working life. In addition there's a service named Github which is also very widely used. A quick summary of what git and Github are can be found [here](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/). We'll take a quick peek at what git is by cloning a repository. The link about clarifies this. In the context of git, cloning is when we copy the source code of an entire project to our own machine.
 
-Git can be found on the department's computers and on all Ubuntu installations. Clone (remember `man git` or `git --help`!) a repository of your liking to your computer and have a look at it's insides. Some examples of Java-repositories are [JUnit](https://github.com/junit-team/junit) and [Google Guava](https://github.com/google/guava)
+Git can be found on the department's computers and on all Ubuntu installations. Clone (the command is `git clone`, `man git-clone` helps!) a repository of your liking to your computer and have a look at it's insides. Some examples of Java-repositories are [JUnit](https://github.com/junit-team/junit) and [Google Guava](https://github.com/google/guava)
 
 # [plan]
 
