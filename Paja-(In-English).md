@@ -10,3 +10,8 @@ Each week has a different set of paja hours during which you can find instructor
 |:--------|:------|:----------|:------|:--------|
 |(no paja) | 12-14, 16-18 | 14-18 | 12-16 | 12-14 |
 
+Second week timetable:
+
+|Monday|Tuesday|Wednesday|Thursday|Friday|
+|:--------|:------|:----------|:------|:--------|
+|10-12,14-16 | 14-16 | 16-18 | 14-16 | 12-16 |
