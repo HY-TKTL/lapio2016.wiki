@@ -8,6 +8,8 @@ After the course everyone should send an email to the course lecturer containing
 
 Deadlines for the exercises:
 
-Week 1: 9.9.2016 klo 23:59:59
+Week 1: 9.9.2016 at 23:59:59
+
+Week 2: 16.9.2016 at 23:59:59
 
 If you encounter problems that nobody can solve in the paja, please email the course lecturer at chra (at) cs.helsinki.fi or using IRC to user Coolness.
