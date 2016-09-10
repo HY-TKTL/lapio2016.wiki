@@ -13,3 +13,9 @@ Paja on ensisijaisesti luokassa BK107, ellei siellä ole jotain muuta opetusta. 
 |(ei pajaa) | 12-14, 16-18 | 14-18 | 12-16 | 12-14 |
 
 
+Toisen viikon paja-ajat:
+
+
+|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|:--------|:------|:----------|:------|:--------|
+|10-12,14-16 | 14-16 | 16-18 | 14-16 | 12-16 |
