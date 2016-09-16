@@ -128,7 +128,7 @@ Laita ääkköset toimimaan ja niin että itse tiedät mistä on kyse.
     - gedit näyttää koodauksen, kun hoveroit hiirtä tiedoston tabin päällä
     - päätteessä komento [file](http://en.wikipedia.org/wiki/File_%28command%29) näyttää tiedoston tyypin ja koodauksen:
 
-        tunnus@melkinkari:~/public_html$ file -i *
+        tunnus@melkinkari:/cs/home/tunnus/public_html$ file -i *
 
         eka.html:  text/html; charset=utf-8
 
