@@ -114,7 +114,7 @@ Fix umlauts. Hopefully in educational and enlightening way.
         in the terminal: [file](http://en.wikipedia.org/wiki/File_%28command%29) shows the encoding and the file type:
 
         ```
-        user@melkki:~/public_html$ file -i *
+        user@melkki:/cs/home/user/public_html$ file -i *
         eka.html:  text/html; charset=utf-8
         ```
     - a lovely little tool, [curl](http://curl.haxx.se/), shows the file encoding as the www server sends it (header Content-Type):
