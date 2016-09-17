@@ -1,6 +1,6 @@
 # Viikko 3
 
-Tutustumme tällä viikolla mm. shell skripteihin, joilla voi kätevästi automatisoida paljon arkipäiväisiä asioita. Lisäksi tarkastelemme eri tapoja saada siirrettyä dataa verkon yli koneelta toiselle.
+Tutustumme tällä viikolla mm. shell-skripteihin, joilla voi kätevästi automatisoida paljon arkipäiväisiä asioita. Lisäksi tarkastelemme eri tapoja saada siirrettyä dataa verkon yli koneelta toiselle.
 
 Etäyhteystehtävät kannattaa tehdä omalta koneelta jos mahdollista. Ne voi tehdä myös laitoksen koneilla, mutta voi tuntua turhalta ottaa etäyhteys laitoksen palvelimelle kun tiedostot ovat käsissäsi jo.
 
