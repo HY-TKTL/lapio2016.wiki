@@ -1,6 +1,6 @@
 # Tietokone työvälineenä
 
-Tervetuloa kurssille Tietokone työvälineenä. 
+Tervetuloa kurssille Tietokone työvälineenä.
 
 Löydät kaiken tarpeellisen oikean reunan sivupalkista. Aloita lukemalla [ohjeet](Ohjeet).
 
