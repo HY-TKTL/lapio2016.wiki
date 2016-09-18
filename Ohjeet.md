@@ -12,4 +12,6 @@ Viikko 1: 9.9.2016 klo 23:59:59
 
 Viikko 2: 16.9.2016 klo 23:59:59
 
+Viikko 3: 23.9.2016 klo 23:59:59
+
 Jos kohtaat ongelmia joita pajassa ei pystytä ratkomaan, ota yhteyttä kurssin opettajaan sähköpostitse chra (ät) cs.helsinki.fi tai mielummin ircissä käyttäjään Coolness.
