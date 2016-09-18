@@ -15,3 +15,10 @@ Second week timetable:
 |Monday|Tuesday|Wednesday|Thursday|Friday|
 |:--------|:------|:----------|:------|:--------|
 |10-12,14-16 | 14-16 | 16-18 | 14-16 | 12-16 |
+
+
+Third week timetable:
+
+|Monday|Tuesday|Wednesday|Thursday|Friday|
+|:--------|:------|:----------|:------|:--------|
+|12-14 | 14-16 | 14-16 | 14-16 | 12-16 | 12-16
