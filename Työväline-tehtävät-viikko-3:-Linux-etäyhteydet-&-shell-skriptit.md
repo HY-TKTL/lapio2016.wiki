@@ -92,7 +92,7 @@ Windows: [Dokan](http://dokan-dev.net/) (ei testattu) tai [ExpanDrive](http://ww
 
 Nyt kun oot käyttänyt ssh:ta ja kavereita, alkaa jo ärsyttää laitoksen salasanan syöttäminen jatkuvasti. Niin ärsyttää muitakin, ja ratkaisu on julkinen+salainen avainpari.
 
-Luo paikallisen tietokoneen *~/.ssh* -hakemistoon julkinen ja salainen avainpari komennolla `ssh-keygen`. Kopioi julkinen avain csfs hakemistoon ~/.ssh. Seuraa vaikka [laitoksen opasta](https://www.cs.helsinki.fi/tietotekniikka/usein-kysytyt-kysymykset#ssh) (kohta ssh-autentikointi) (tai `man ssh`).
+Luo paikallisen tietokoneen *~/.ssh* -hakemistoon julkinen ja salainen avainpari komennolla `ssh-keygen`. Kopioi julkinen avain **AD** hakemistoon ~/.ssh. Seuraa vaikka [laitoksen opasta](https://www.cs.helsinki.fi/tietotekniikka/usein-kysytyt-kysymykset#ssh) (kohta ssh-autentikointi) (tai `man ssh`).
 
 (Reipas ja tietoturvallinen opiskelija käyttää vipuja `-t RSA` ja `-b 4096`. Bonus: miksi?)
 
