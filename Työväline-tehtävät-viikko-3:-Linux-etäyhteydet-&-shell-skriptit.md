@@ -159,7 +159,7 @@ Tarkistetaan & kerrataan että cs-kotihakemistossasi on järkevät oikeudet.
     -rw-r--r--   1 kayttaja tkol      3091 Dec 28  2013 index.html
     ```
 3. Ks. `ls -la` komennon [tulkintaohje](http://catcode.com/teachmod/) (ensimmäiset neljä kappaletta).
-4. Ks. mihin ryhmään itse kuulut: komenna "id". uid on käyttäjätunnuksesi, gid oletusryhmäsi. Pääaineopiskelijoilla se on tkol (lyhenne laitoksen vanhasta nimestä "tietojenkäsittelyopin laitos"), sivuaineopiskelijoilla oman laitoksen lyhenne.
+4. Ks. mihin ryhmään itse kuulut: komenna "id". uid on käyttäjätunnuksesi, gid oletusryhmäsi. Pääaineopiskelijoilla se on tkol (lyhenne laitoksen vanhasta nimestä "tietojenkäsittelyopin laitos") tai hyad-all, sivuaineopiskelijoilla oman laitoksen lyhenne.
 5. Pohdi seuraavia.
     1. Jos hakemistolla on lukuoikeus (r) ryhmällä (g) tai muilla (o), muut opiskelijat pääsevät halutessaan katsomaan, mitä tiedostoja on tarjolla.
     2. Jos lisäksi tiedostoilla on lukuoikeus ryhmällä/muilla, pääsevät muut katsomaan myös itse tiedostot.
