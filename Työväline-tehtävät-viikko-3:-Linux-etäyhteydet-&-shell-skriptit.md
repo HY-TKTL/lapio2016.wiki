@@ -139,7 +139,7 @@ Kopioi rsyncilla hakemisto (esim. ~/Documents) palvelimelle hakemistoon ~/bakup.
 
 Tavoite on, että ~/Documents on palvelimella hakemisto ~/bakup/Documents, ei niin että  ~/Documents -hakemiston sisältö on palvelimella hakemistossa ~/bakup!
 
-**Huom.** rsync toimii eri tavoin riippuen, laitatko lähdehakemiston perään kauttamerkin "/". Yleensä et halua laittaa kauttamerkkiä, jolloin kopioidaan hakemisto, ei sen sisältöä.
+**Huom.** rsync toimii eri tavoin riippuen, laitatko lähdehakemiston perään kauttamerkin "/". Yleensä et halua laittaa kauttamerkkiä, jolloin kopioidaan koko hakemisto, ei vain sen sisältöä.
 
 # [chmod-redux]
 
