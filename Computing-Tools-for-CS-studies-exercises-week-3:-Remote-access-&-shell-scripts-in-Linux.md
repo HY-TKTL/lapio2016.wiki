@@ -63,7 +63,7 @@ In Ubuntu: Places → Connect to Server (in Unity, you’ll find “Connect to S
 Ubuntu 14.04
 
 Open file browser (Home folder); File > Connect to server.
-- Server address: sftp://omatunnus@shell.cs.helsinki.fi
+- Server address: sftp://username@shell.cs.helsinki.fi
 
 
 Ubuntu 12.04
