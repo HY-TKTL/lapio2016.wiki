@@ -1,6 +1,6 @@
 # Viikko 3
 
-Tutustumme tällä viikolla mm. shell skripteihin, joilla voi kätevästi automatisoida paljon arkipäiväisiä asioita. Lisäksi tarkastelemme eri tapoja saada siirrettyä dataa verkon yli koneelta toiselle.
+Tutustumme tällä viikolla mm. shell-skripteihin, joilla voi kätevästi automatisoida paljon arkipäiväisiä asioita. Lisäksi tarkastelemme eri tapoja saada siirrettyä dataa verkon yli koneelta toiselle.
 
 Etäyhteystehtävät kannattaa tehdä omalta koneelta jos mahdollista. Ne voi tehdä myös laitoksen koneilla, mutta voi tuntua turhalta ottaa etäyhteys laitoksen palvelimelle kun tiedostot ovat käsissäsi jo.
 
@@ -92,7 +92,7 @@ Windows: [Dokan](http://dokan-dev.net/) (ei testattu) tai [ExpanDrive](http://ww
 
 Nyt kun oot käyttänyt ssh:ta ja kavereita, alkaa jo ärsyttää laitoksen salasanan syöttäminen jatkuvasti. Niin ärsyttää muitakin, ja ratkaisu on julkinen+salainen avainpari.
 
-Luo paikallisen tietokoneen *~/.ssh* -hakemistoon julkinen ja salainen avainpari komennolla `ssh-keygen`. Kopioi julkinen avain csfs hakemistoon ~/.ssh. Seuraa vaikka [laitoksen opasta](https://www.cs.helsinki.fi/tietotekniikka/usein-kysytyt-kysymykset#ssh) (kohta ssh-autentikointi) (tai `man ssh`).
+Luo paikallisen tietokoneen *~/.ssh* -hakemistoon julkinen ja salainen avainpari komennolla `ssh-keygen`. Kopioi julkinen avain **AD** hakemistoon ~/.ssh. Seuraa vaikka [laitoksen opasta](https://www.cs.helsinki.fi/tietotekniikka/usein-kysytyt-kysymykset#ssh) (kohta ssh-autentikointi) (tai `man ssh`).
 
 (Reipas ja tietoturvallinen opiskelija käyttää vipuja `-t RSA` ja `-b 4096`. Bonus: miksi?)
 
@@ -139,7 +139,7 @@ Kopioi rsyncilla hakemisto (esim. ~/Documents) palvelimelle hakemistoon ~/bakup.
 
 Tavoite on, että ~/Documents on palvelimella hakemisto ~/bakup/Documents, ei niin että  ~/Documents -hakemiston sisältö on palvelimella hakemistossa ~/bakup!
 
-**Huom.** rsync toimii eri tavoin riippuen, laitatko lähdehakemiston perään kauttamerkin "/". Yleensä et halua laittaa kauttamerkkiä, jolloin kopioidaan hakemisto, ei sen sisältöä.
+**Huom.** rsync toimii eri tavoin riippuen, laitatko lähdehakemiston perään kauttamerkin "/". Yleensä et halua laittaa kauttamerkkiä, jolloin kopioidaan koko hakemisto, ei vain sen sisältöä.
 
 # [chmod-redux]
 
@@ -159,7 +159,7 @@ Tarkistetaan & kerrataan että cs-kotihakemistossasi on järkevät oikeudet.
     -rw-r--r--   1 kayttaja tkol      3091 Dec 28  2013 index.html
     ```
 3. Ks. `ls -la` komennon [tulkintaohje](http://catcode.com/teachmod/) (ensimmäiset neljä kappaletta).
-4. Ks. mihin ryhmään itse kuulut: komenna "id". uid on käyttäjätunnuksesi, gid oletusryhmäsi. Pääaineopiskelijoilla se on tkol (lyhenne laitoksen vanhasta nimestä "tietojenkäsittelyopin laitos"), sivuaineopiskelijoilla oman laitoksen lyhenne.
+4. Ks. mihin ryhmään itse kuulut: komenna "id". uid on käyttäjätunnuksesi, gid oletusryhmäsi. Pääaineopiskelijoilla se on tkol (lyhenne laitoksen vanhasta nimestä "tietojenkäsittelyopin laitos") tai hyad-all, sivuaineopiskelijoilla oman laitoksen lyhenne.
 5. Pohdi seuraavia.
     1. Jos hakemistolla on lukuoikeus (r) ryhmällä (g) tai muilla (o), muut opiskelijat pääsevät halutessaan katsomaan, mitä tiedostoja on tarjolla.
     2. Jos lisäksi tiedostoilla on lukuoikeus ryhmällä/muilla, pääsevät muut katsomaan myös itse tiedostot.

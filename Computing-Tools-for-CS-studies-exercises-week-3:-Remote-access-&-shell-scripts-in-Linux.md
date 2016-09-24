@@ -60,6 +60,13 @@ More convenient still is an ssh network drive: your departmental home directory 
 
 In Ubuntu: Places → Connect to Server (in Unity, you’ll find “Connect to Server” in the File menu of the File Browser). You’ll need to fill in the following settings:
 
+Ubuntu 14.04
+
+Open file browser (Home folder); File > Connect to server.
+- Server address: sftp://username@shell.cs.helsinki.fi
+
+
+Ubuntu 12.04
 - Service type: "SSH"
 - Server: "shell.cs.helsinki.fi"
 - Folder: "/home/fs/username" (fill in your own username)
