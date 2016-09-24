@@ -70,7 +70,7 @@ Katsele seuraavaksi sivua ja lataa sieltä ainakin muutama scripti. Huomaa, ett�
 
 # [irssi-kanavat]
 
-Nyt kun irssisi on täydellinen, voit miettiä, että millä kanavilla et vielä ole. Melkein kaikilla kursseilla on oma kurssikanava, jossa voi kysyä apua kurssin tehtäviin liittyen. Tarkasta [fuksi-wikin listasta](http://fuksiwiki.tko-aly.fi/Kurssikanavat), että millä kanavilla et vielä ole, ja liity niille! 
+Nyt kun irssisi on täydellinen, voit miettiä, että millä kanavilla et vielä ole. Melkein kaikilla kursseilla on oma kurssikanava, jossa voi kysyä apua kurssin tehtäviin liittyen. Tarkasta [fuksi-wikin listasta](http://fuksiwiki.tko-aly.fi/Kurssikanavat), että millä kanavilla et vielä ole, ja liity niille!
 
 # [kurssipalaute]
 
