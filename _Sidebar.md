@@ -7,6 +7,7 @@
   * [Viikko 1](Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1%3A-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6)
   * [Viikko 2](https://github.com/HY-TKTL/lapio2016/wiki/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-2:-HTML(5)-ja-CSS)
   * [Viikko 3](https://github.com/HY-TKTL/lapio2016/wiki/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-3:-Linux-et%C3%A4yhteydet-&-shell-skriptit)
+  * [Viikko 4](https://github.com/HY-TKTL/lapio2016/wiki/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-4:-Versionhallinta-ja-IRC)
 * [TVT-Ajokortti](TVT-Ajokortti)
 
 # Computing Tools for CS studies
