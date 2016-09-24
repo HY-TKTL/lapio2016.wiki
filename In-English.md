@@ -14,4 +14,6 @@ Week 2: 16.9.2016 at 23:59:59
 
 Week 3: 23.9.2016 at 23:59:59
 
+Week 4: 30.9.2016 at 23:59:59
+
 If you encounter problems that nobody can solve in the paja, please email the course lecturer at chra (at) cs.helsinki.fi or using IRC to user Coolness.
