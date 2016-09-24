@@ -1,8 +1,6 @@
-# Working title Versionhallinta
+# Versionhallinta ja IRC
 
-Tällä viikolla tutustumme syvemmin
-
-
+Ensimmäisellä viikolla teimme pika-katsauksen git-versionhallintajärjestelmään. Tällä viikolla syvennymme siihen lisää. Tämän viikon tehtävät ovat lepsuja ja kivoja :) Teemme muun muassa oman sivun maailmankuuluun [lapio-galleriaan](https://coolnesss.github.io/lapio-galleria/). Lisäksi tutustumme irssi-skripteihin.
 
 # [github]
 Ensimmäisellä viikolla kloonasimme Git repositorion ja katselimme sen sisältämää koodia. Tällä viikolla perehdymme syvemmin gitiin ja Githubiin. Luo itsellesi ensin tunnus [Githubiin](https://github.com/) haluamallasi nimimerkillä. Jos sinulla on jo tunnus, kirjaudu sisään palveluun.
@@ -46,10 +44,50 @@ Oikeasti master-branchiin ei yleensä kannata pushata jos aikoo tehdä muutoksis
 
 # [github-pull-request]
 
-Kun olet pushannut muutokset, voit tehdä [pull request](https://help.github.com/articles/about-pull-requests/).
+Kun olet pushannut muutokset, voit tehdä [pull requestin](https://help.github.com/articles/about-pull-requests/).
 
 Seuraa [ohjeita](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request).
 
 Kun olet tehnyt pull requestin, siinä olevat muutokset voidaan liittää alkuperäiseen lapio-galleria-repositorioon. Tämän voivat tehdä vain käyttäjät, joilla on push-oikeus repositorioon.
 
 Kun pull requestisi on mergetty, profiilisi näkyy osoitteessa https://coolnesss.github.io/lapio-galleria/.
+
+# [irssi-recap]
+Viikolla 1 jätimme palvelimelle auki oman irc-clientimme tehtävässä [ssh-irc]. Teimme myös aliaksen `irc` joka avaa etäyhteyden palvelimelle, ja ottaa esiin irssin.
+
+Varmista, että tuo alias toimii, ja jos jostain syystä se ei toimi eli et saa näkyviin irssiä jossa olet liittynyt kanaville, noudata tehtävän ohjeita uudestaan ja hanki itsesi irciin!
+
+
+# [irssi-nickcolor]
+
+Asennamme elämää helpottavia scriptejä irssiin joiden ansiosta ircin käyttö muuttuu superhauskaksi. Aloitetaan etsimällä irssin scripti-indeksistä https://scripts.irssi.org/ scripti nimeltä `nickcolor.pl`. Se värjää eri keskustelijoiden nimet omalla värillä, niin että on helpompi tunnistaa kuka sanoo mitäkin.
+
+Lataa .pl päätteinen scripti sivulta ja talleta se sivulla mainittuun kansioon. Avaa nyt oma irssisi, ja aja siellä komento `script load nickcolor.pl`. Katsele kanaviasi. Seuraavan kerran kun joku puhuu, hänen nimellään on väri!
+
+# [irssi-more-scripts]
+
+Katsele seuraavaksi sivua ja lataa sieltä ainakin muutama scripti. Huomaa, että melkki / muu palvelin voi kaatua ajoittain. Mitä voisit tehdä, että et joudu aina yhdistämään palvelimelle ja liittymään kanaville erikseen uudestaan? Hanki scripti joka tekee tämän puolestasi.
+
+# [irssi-kanavat]
+
+Nyt kun irssisi on täydellinen, voit miettiä, että millä kanavilla et vielä ole. Melkein kaikilla kursseilla on oma kurssikanava, jossa voi kysyä apua kurssin tehtäviin liittyen. Tarkasta [fuksi-wikin listasta](http://fuksiwiki.tko-aly.fi/Kurssikanavat), että millä kanavilla et vielä ole, ja liity niille! 
+
+# [kurssipalaute]
+
+Anna [kurssipalautetta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)!  Saat pisteen!
+
+Tehtävät loppuivat.
+
+Vielä on henkilökohtainen palaute, jossa kartoitetaan, että mitä opit ja mitä olisi pitänyt oppia. Ohjeet tämän tekemiseen löytyvät viikon 39 aikana kurssisivulta.
+
+## Tarkistuspiste
+
+Viime viikolla oli pari vaarallista tehtävää. Nyt teillä pyörii ajelehtivia croneja ympäri pajaa & salaamattomia yksityisiä ssh-avaimia kotihakemistossa. Tai .htaccess-tiedosto on livahtanut väärään paikkaan, eikä kotihakemistoon pääse. Korjataan ongelmat.
+
+1. Tarkista että ssh-avaimessasi on salasana
+2. Tarkista että et ole jättänyt cronia lojumaan
+3. Tarkista vielä onko wget-images -skriptin jäljiltä jäänyt ylimääräisiä giganttisia hakemistoja. Jos on, niin poista ne.
+
+Tarkista pisteesi <https://lapiostats.herokuapp.com> ja kerro pajassa lapio-ohjaajalle jos niissä on jotain pielessä. Voit laittaa asiasta myös sähköpostia.
+
+Hyvää syksyn jatkoa ja paljon tsemppiä muihin opintoihin! Muista kiittää paja-ohjaajia jos heistä oli apua :)
