@@ -19,3 +19,4 @@
   * [Week 1](Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment)
   * [Week 2](https://github.com/HY-TKTL/lapio2016/wiki/Computing-Tools-for-CS-studies-exercises-week-2:-HTML(5)-and-CSS)
   * [Week 3](https://github.com/HY-TKTL/lapio2016/wiki/Computing-Tools-for-CS-studies-exercises-week-3:-Remote-access-&-shell-scripts-in-Linux)
+  * [Week 4](https://github.com/HY-TKTL/lapio2016/wiki/Computing-Tools-for-CS-studies-exercises-week-4:-Version-Control-and-IRC)
