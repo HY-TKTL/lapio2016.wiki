@@ -16,7 +16,7 @@ Luo koneellesi kansio, johon tulee oma projektisi. Projektisi voi sisältää l�
 
 Luo seuraavaksi itsellesi repositorio sivulle. Keksi sille hauska nimi, ja [valitse sille lisenssi](https://help.github.com/articles/open-source-licensing/). [Kannattaa käyttää](http://www.pcworld.com/article/209891/10_reasons_open_source_is_good_for_business.html) avoimen lähdekoodin lisenssiä.
 
-Siirrä seuraavaksi aiemmassa kohdassa luotu projektisi omaan github repositorioosi seuraamalla [Githubin ohjeita](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/). Käytä repositorioita joka luotiin viikon alussa.
+Siirrä seuraavaksi aiemmassa kohdassa luotu projektisi omaan github repositorioosi seuraamalla [Githubin ohjeita](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
 
 # [git-pull]
 
