@@ -38,7 +38,7 @@ Ota mallia `template.json`-tiedostosta, ja vaihda `name`-, `picture`-, `ircnick`
 
 # [git-commit]
 
-Kun olet valmis, committaa muutos versionhallintaan ja pushaa committi forkkisi master-branchiin ([ohjeet](https://help.github.com/articles/adding-a-file-to-a-repository-from-the-command-line/)).
+Kun olet valmis, committaa muutos versionhallintaan (nimeä committisi kuvaavasti!) ja pushaa committi forkkisi master-branchiin ([ohjeet](https://help.github.com/articles/adding-a-file-to-a-repository-from-the-command-line/)).
 
 Oikeasti master-branchiin ei yleensä kannata pushata jos aikoo tehdä muutoksista pull requestin.
 
@@ -46,7 +46,7 @@ Oikeasti master-branchiin ei yleensä kannata pushata jos aikoo tehdä muutoksis
 
 Kun olet pushannut muutokset, voit tehdä [pull requestin](https://help.github.com/articles/about-pull-requests/).
 
-Seuraa [ohjeita](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request).
+Seuraa [ohjeita](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request). Muista antaa pull requestillesi kuvaava nimi.
 
 Kun olet tehnyt pull requestin, siinä olevat muutokset voidaan liittää alkuperäiseen lapio-galleria-repositorioon. Tämän voivat tehdä vain käyttäjät, joilla on push-oikeus repositorioon.
 
