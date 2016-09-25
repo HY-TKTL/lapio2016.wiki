@@ -39,7 +39,7 @@ Look at the `template.json`-file and change the  `name`-, `picture`-, `ircnick`-
 
 # [git-commit]
 
-When you're done, commit your changes to version control and push your commit to the master-branch of your fork. Instructions can be found for example [here](https://help.github.com/articles/adding-a-file-to-a-repository-from-the-command-line/).
+When you're done, commit your changes to version control (name the commit descriptively!) and push your commit to the master-branch of your fork. Instructions can be found for example [here](https://help.github.com/articles/adding-a-file-to-a-repository-from-the-command-line/).
 
 In actual projects you should not push to master branch if you're going to make a pull request, like we are in the next assignment.
 
@@ -48,7 +48,7 @@ In actual projects you should not push to master branch if you're going to make 
 Once you've pushed your changes you can make a
 [pull request](https://help.github.com/articles/about-pull-requests/).
 
-Follow the  [instructions](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request).
+Follow the  [instructions](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request). Remember to give your pull request a descriptive title.
 
 Once you've done the pull request, the changes that it makes to to the repository can be merged with the original repository. This can be done only be users with push-rights to the repository, such as the paja-instructors.
 
