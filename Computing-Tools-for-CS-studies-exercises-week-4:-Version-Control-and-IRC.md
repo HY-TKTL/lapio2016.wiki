@@ -28,7 +28,7 @@ Get the missing files to your computer using the command `git pull`.
 
 Fork the [Lapio-Gallery repository](https://github.com/Coolnesss/lapio-galleria). Instructions on how to fork can be found [here](https://help.github.com/articles/fork-a-repo/).
 
-[Clone](https://help.github.com/articles/fork-a-repo/#step-2-create-a-local-clone-of-your-fork) your fork to your own computer as you did on week one in the exercise [[git]](https://github.com/HY-TKTL/lapio2016/wiki/Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment#git).
+[Clone](https://help.github.com/articles/fork-a-repo/#step-2-create-a-local-clone-of-your-fork) your fork to your own computer as you did on week one in the exercise [\[git\]](https://github.com/HY-TKTL/lapio2016/wiki/Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment#git).
 
 # [my-info]
 
