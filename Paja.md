@@ -25,3 +25,9 @@ Kolmannen viikon paja-ajat:
 |Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
 |:--------|:------|:----------|:------|:--------|
 |12-14 | 14-16 | 14-16 | 14-16 | 12-16 | 12-16
+
+Neljännen viikon paja-ajat:
+
+|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|:--------|:------|:----------|:------|:--------|
+|12-14 | 14-16 | 14-16 | 14-16 | 14-16 | 12-18
