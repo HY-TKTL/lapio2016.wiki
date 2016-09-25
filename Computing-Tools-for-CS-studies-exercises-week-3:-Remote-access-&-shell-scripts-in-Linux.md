@@ -124,9 +124,9 @@ So move the SAME file again! Which one was faster (1st or 2nd)? In addition: rsy
 
 # [rsync-directory]
 
-Use [rsync](http://en.wikipedia.org/wiki/Rsync) to copy a directory (e.g. ~/Documents) from your local computer to the directory ~/bakup on departments server. In rsync you can copy a directory by using the option `-a`, which you’d use pretty much always anyhow. Cf. `man rsync` or the [best tutorial I ever found](http://www.enterprisenetworkingplanet.com/netos/article.php/10951_1573881_2/rsync-A-Backup-Strategy-for-Modern-Times.htm), from 2004.
+Use [rsync](http://en.wikipedia.org/wiki/Rsync) to copy a directory (e.g. ~/Documents) from your local computer to the directory ~/backup on the department's server. In rsync you can copy a directory by using the option `-a`, which you’d use pretty much always anyhow. Cf. `man rsync` or the [best tutorial I ever found](http://www.enterprisenetworkingplanet.com/netos/article.php/10951_1573881_2/rsync-A-Backup-Strategy-for-Modern-Times.htm), from 2004.
 
-What we want here is that the ~/Documents directory on your home computer/laptop is the same as the directory ~/bakup/Documents on your departmental drive, not that the contents of your Documents directory are in the directory ~/bakup at the department!
+What we want here is that the ~/Documents directory on your home computer/laptop is the same as the directory ~/backup/Documents on your departmental drive, not that the contents of your Documents directory are in the directory ~/backup at the department!
 
 Note: rsync operates differently depending on whether you include “/” after the source directory. Usually you don’t want to use “/”, so that the directory, not only its contents, are copied.
 
