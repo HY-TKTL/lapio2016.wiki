@@ -50,7 +50,9 @@ Once you've pushed your changes you can make a
 
 Follow the  [instructions](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request). Remember to give your pull request a descriptive title.
 
-Once you've done the pull request, the changes that it makes to to the repository can be merged with the original repository. This can be done only be users with push-rights to the repository, such as the paja-instructors.
+Once you've done the pull request, the changes that it makes to the repository can be merged to the original repository. This can be done only by users with push-rights to the repository, such as the paja-instructors.
+
+Your pull request will also be reviewed before the merge. Remember to check your GitHub notifications, in case you get any feedback on your pull request. If you did, fix the errors.
 
 Once your pull request has been merged, your profile will be visible at https://coolnesss.github.io/lapio-galleria/.
 
