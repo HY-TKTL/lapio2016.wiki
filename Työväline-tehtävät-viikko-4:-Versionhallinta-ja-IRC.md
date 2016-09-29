@@ -48,7 +48,9 @@ Kun olet pushannut muutokset, voit tehdä [pull requestin](https://help.github.c
 
 Seuraa [ohjeita](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request). Muista antaa pull requestillesi kuvaava nimi.
 
-Kun olet tehnyt pull requestin, siinä olevat muutokset voidaan liittää alkuperäiseen lapio-galleria-repositorioon. Tämän voivat tehdä vain käyttäjät, joilla on push-oikeus repositorioon.
+Kun olet tehnyt pull requestin, siinä olevat muutokset voidaan liittää ("merge") alkuperäiseen lapio-galleria-repositorioon. Tämän voivat tehdä vain käyttäjät, joilla on push-oikeus repositorioon.
+
+Pull requestisi myös tarkistetataan ennen mergeä. Muista käydä myöhemmin katsomassa GitHubissa, oletko saanut palautetta pull requestistasi. Jos olet, korjaa virheet.
 
 Kun pull requestisi on mergetty, profiilisi näkyy osoitteessa https://coolnesss.github.io/lapio-galleria/.
 
